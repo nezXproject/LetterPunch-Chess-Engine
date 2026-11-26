@@ -111,4 +111,4 @@ These are initial-position checks only, not proof that all special positions and
 
 ## License
 
-No license has been selected yet. Add a `LICENSE` file before public redistribution or accepting external contributions.
+MIT`LICENSE`
