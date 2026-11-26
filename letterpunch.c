@@ -1,20 +1,5 @@
 #define _POSIX_C_SOURCE 200809L
-/*
- * LetterPunch Chess Engine - Punch 1 Pocker
- * Initial C prototype, UCI interface.
- *
- * Build:
- *   gcc -O3 -std=c11 -Wall -Wextra -pedantic letterpunch.c -o letterpunch
- *
- * Run:
- *   ./letterpunch
- *
- * UCI commands supported:
- *   uci, isready, ucinewgame, position startpos [moves ...],
- *   position fen <six FEN fields> [moves ...], go depth N, stop, quit
- *
- * This is a development baseline, not a tournament-certified engine.
- */
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
