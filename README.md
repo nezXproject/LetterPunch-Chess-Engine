@@ -1,4 +1,4 @@
-# LetterPunch V1 "Pocker"
+# LetterPunch
 
 Mesin catur (chess engine) berbasis protokol **UCI**, ditulis dalam C++ dalam satu file sumber.
 LetterPunch hanya berisi "otak" catur: tidak ada papan grafis. Untuk bermain melawannya, sambungkan
@@ -351,4 +351,4 @@ Nama dan versi engine diatur lewat makro `ENGINE_NAME` di bagian atas file.
 
 - Kode engine ditulis dari nol untuk proyek ini.
 - Tabel posisi bidak dan nilai material berasal dari fungsi evaluasi **PeSTO** karya Ronald Friederich (Rofchade). Kredit untuk beliau.
-- Proyek ini **belum memiliki lisensi**. Pilih lisensi yang Anda inginkan (misalnya MIT atau GPL) sebelum membagikannya ke orang lain.
+- Proyek ini **berlisensi MIT**.
